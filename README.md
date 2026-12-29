@@ -1,5 +1,9 @@
 # Explain Itself to the Locksmith
 
+[![Your Keys Locked Themselves Inside - One-Sentence Excuse](https://make.fun/badge/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01.svg)](https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01)
+[![Rank](https://make.fun/badge/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01/hanifestore/explain-itself-to-the-locksmith/rank.svg)](https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01)
+[![Reward](https://make.fun/badge/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01/hanifestore/explain-itself-to-the-locksmith/reward.svg)](https://make.fun/bounty/u-zbgdsb-your-keys-locked-themselves-inside-one-53e88b01)
+
 One-sentence excuse spoken by a set of keys that locked themselves
 inside, written for the make.fun bounty "Your Keys Locked Themselves
 Inside - One-Sentence Excuse".
