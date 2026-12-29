@@ -31,6 +31,13 @@ function check(text: string): void {
   if (parts.length !== 1 || !text.endsWith(".")) {
     throw new Error("entry must be exactly one sentence");
   }
+  // No links or handles: the excuse is spoken by the keys, and a
+  // web address, domain, or social handle would break that voice
+  // (and the no-link rule for entries). Reject them explicitly so
+  // a later edit cannot smuggle one in unnoticed.
+  if (/(https?:|www\.|@\w|\b\w+\.(com|net|org|io|fun)\b)/i.test(text)) {
+    throw new Error("entry must not contain a link or handle");
+  }
   for (const piece of ["$189 smart lock", "midnight", "fingerprint", "locksmith"]) {
     if (!text.includes(piece)) {
       throw new Error(`missing load-bearing detail: ${piece}`);

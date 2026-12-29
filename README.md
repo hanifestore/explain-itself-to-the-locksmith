@@ -16,4 +16,5 @@ node main.ts
 
 The program writes the sentence to `/output/entry.txt` (or to
 `$MAKEFUN_OUTPUT_DIR/entry.txt` when that variable is set) and
-verifies it against the 1-200 character, one-sentence gate.
+verifies it against the 1-200 character, one-sentence gate,
+rejecting any link or handle so the keys' voice stays clean.
